@@ -1,0 +1,1 @@
+:root{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light;--bg:#f6f5f1;--ink:#1f2623;--muted:#56605b;color:var(--ink);background:var(--bg);font-family:system-ui,sans-serif}body{margin:0}main{max-width:40rem;margin:0 auto;padding:4rem 1rem;line-height:1.5}.note{color:var(--muted)}
